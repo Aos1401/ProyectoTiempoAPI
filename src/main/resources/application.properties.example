@@ -1,0 +1,8 @@
+# Configuración del Servidor
+server.port=8081
+
+# Geoapify API Key (Consigue la tuya en https://www.geoapify.com/)
+Geoapify.api.key=TU_CLAVE_AQUI
+
+# OpenWeatherMap API Key (Consigue la tuya en https://openweathermap.org/)
+openWeatherMap.api.key=TU_CLAVE_AQUI

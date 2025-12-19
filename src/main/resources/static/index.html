@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Clima en Ciudades de España</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="card-container">
+    <h1 class="title">Clima en España 🇪🇸</h1>
+    <p class="subtitle">Selecciona una ciudad para obtener su temperatura actual.</p>
+
+    <div id="weather-form" class="form-section">
+        <div class="form-group">
+            <label for="city-select">Selecciona la Ciudad:</label>
+            <select id="city-select"></select>
+        </div>
+
+        <button id="fetch-button" class="btn btn-primary">
+            <span id="button-text">Obtener Clima</span>
+        </button>
+    </div>
+
+    <div id="result-area" class="result-section">
+        <div id="message" class="message-text">Selecciona una ciudad y presiona el botón.</div>
+
+        <div id="weather-card" class="weather-card hidden">
+            <div class="weather-info">
+                <p id="weather-city"></p>
+                <p id="weather-temp"></p>
+            </div>
+            <p id="weather-description"></p>
+        </div>
+    </div>
+
+    <div id="error-message-box" class="error-box hidden" role="alert">
+        <span class="error-label">Error:</span> <span id="error-text"></span>
+    </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
